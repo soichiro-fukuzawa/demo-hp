@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事業案内 - Next Asset Management</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Next Asset Managementの事業案内ページです。プロパティマネジメント、アセットマネジメント、コンサルティングの3つの柱で、お客様の資産価値を最大化するプロセスと強みをご紹介します。">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800">
+
+    <!-- ヘッダー (背景白バージョン) -->
+    <header id="header" class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-gray-800 logo-text">Next Asset</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-gray-700 hover:text-[#C00404] transition">ホーム</a>
+                <a href="service.html" class="text-[#C00404] font-bold transition">事業案内</a>
+                <a href="feature.html" class="text-gray-700 hover:text-[#C00404] transition">特徴</a>
+                <a href="company.html" class="text-gray-700 hover:text-[#C00404] transition">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-700 hover:text-[#C00404] transition whitespace-nowrap">仲介業者専用 ITANDI BB</a>
+                <a href="contact.html"
+                    class="bg-[#C00404] text-white px-4 py-2 rounded-md hover:bg-[#a00303] transition">お問い合わせ</a>
+            </nav>
+            <button id="hamburger-btn" class="md:hidden text-gray-800 z-50">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="hidden">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <!-- モバイル用メニュー -->
+        <div id="mobile-menu" class="md:hidden bg-white">
+            <nav class="flex flex-col items-center space-y-4 py-8">
+                <a href="./index.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">ホーム</a>
+                <a href="./service.html" class="text-[#C00404] font-bold hover:text-[#C00404] transition block py-2">事業案内</a>
+                <a href="./feature.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">特徴</a>
+                <a href="./company.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-700 hover:text-[#C00404] transition whitespace-nowrap block py-2">仲介業者専用 ITANDI
+                    BB</a>
+                <a href="./contact.html"
+                    class="bg-[#C00404] text-white px-6 py-2 rounded-md hover:bg-[#a00303] transition block mt-4">お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ページヘッダー -->
+        <section class="bg-black text-white py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-5xl font-bold">SERVICE</h1>
+                <p class="text-lg mt-2">事業案内</p>
+            </div>
+        </section>
+
+        <!-- イントロダクション -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center max-w-4xl">
+                <h2 class="text-3xl font-bold text-gray-800 fade-in">お客様の資産を、未来へつなぐための3つの柱</h2>
+                <p class="text-gray-600 mt-4 leading-relaxed fade-in">
+                    私たちは、不動産の価値を最大化するために、3つの専門分野を連携させたワンストップサービスを提供しています。日々の運営管理から、中長期的な資産戦略、そして個別の課題解決まで。あらゆるフェーズでお客様に寄り添い、最適なソリューションで資産の成長をサポートします。
+                </p>
+            </div>
+        </section>
+
+        <!-- Service 1: プロパティマネジメント -->
+        <section class="py-20 bg-gray-50 overflow-hidden">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2 fade-in">
+                        <img src="https://placehold.co/600x450/000000/ffffff?text=Property+Management" alt="モダンなマンションの外観" class="rounded-lg shadow-xl w-full">
+                    </div>
+                    <div class="md:w-1/2 fade-in" style="transition-delay: 200ms;">
+                        <span class="text-[#C00404] font-bold">SERVICE 01</span>
+                        <h3 class="text-3xl font-bold mt-1 mb-4">プロパティマネジメント</h3>
+                        <p class="text-gray-600 mb-6">不動産の価値を、日々の運営から最大化する。オーナー様に代わり、入居者募集、賃貸借契約、賃料管理、建物メンテナンスまで、収益不動産の運営に関するあらゆる業務を遂行します。</p>
+                        <div class="border-t pt-4">
+                            <h4 class="font-bold mb-2">主な業務内容</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>リーシングマネジメント（テナント募集）</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>契約・更新・解約手続き</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>賃料・共益費等の請求・回収</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>建物・設備の維持管理、長期修繕計画策定</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 2: アセットマネジメント -->
+        <section class="py-20 bg-white overflow-hidden">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row-reverse items-center gap-12">
+                    <div class="md:w-1/2 fade-in">
+                        <img src="https://placehold.co/600x450/333333/ffffff?text=Asset+Management" alt="都市の金融街の風景" class="rounded-lg shadow-xl w-full">
+                    </div>
+                    <div class="md:w-1/2 fade-in" style="transition-delay: 200ms;">
+                        <span class="text-[#C00404] font-bold">SERVICE 02</span>
+                        <h3 class="text-3xl font-bold mt-1 mb-4">アセットマネジメント</h3>
+                        <p class="text-gray-600 mb-6">投資家の視点から、不動産の収益性を追求する。市場分析やキャッシュフローのシミュレーションに基づき、最適な投資戦略を策定。資産の取得から運用、売却までをトータルで支援し、投資効果の最大化を目指します。</p>
+                        <div class="border-t pt-4">
+                            <h4 class="font-bold mb-2">主な業務内容</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>投資分析・戦略立案</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>資金調達（ファイナンス）アレンジメント</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>バリューアップ施策の企画・実行</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>売却戦略の策定・実行支援</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service 3: コンサルティング -->
+        <section class="py-20 bg-gray-50 overflow-hidden">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2 fade-in">
+                        <img src="https://placehold.co/600x450/111111/ffffff?text=Consulting" alt="ミーティングで図面を指し示す専門家" class="rounded-lg shadow-xl w-full">
+                    </div>
+                    <div class="md:w-1/2 fade-in" style="transition-delay: 200ms;">
+                        <span class="text-[#C00404] font-bold">SERVICE 03</span>
+                        <h3 class="text-3xl font-bold mt-1 mb-4">コンサルティング</h3>
+                        <p class="text-gray-600 mb-6">あらゆる不動産の課題に、専門家として応える。相続、資産組み換え、土地の有効活用、CRE戦略（企業不動産戦略）など、お客様が抱える複雑な課題に対し、豊富な知識とネットワークを駆使して最適な解決策を導き出します。</p>
+                        <div class="border-t pt-4">
+                            <h4 class="font-bold mb-2">主な業務内容</h4>
+                            <ul class="space-y-2 text-sm text-gray-700">
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>相続・事業承継コンサルティング</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>不動産ポートフォリオの最適化提案</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>遊休不動産の活用企画</li>
+                                <li class="flex items-center"><span class="text-[#C00404] mr-2">✓</span>デューデリジェンス（物件調査）支援</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ご契約までの流れ -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                     <h2 class="text-4xl font-bold fade-in">Flow</h2>
+                     <p class="text-gray-500 mt-1 fade-in">ご契約までの流れ</p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center justify-center md:items-start w-full max-w-5xl mx-auto">
+                    <div class="flex-1 text-center fade-in">
+                        <div class="bg-[#C00404] text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">01</div>
+                        <h3 class="font-bold text-lg">ヒアリング</h3>
+                        <p class="text-sm text-gray-600 mt-1 px-2">お客様の現状やご要望を詳しくお伺いします。</p>
+                    </div>
+                    <div class="w-full md:w-auto md:flex-1 flex justify-center items-center h-16 md:h-20 text-gray-300 fade-in" style="transition-delay: 100ms;">
+                        <svg class="w-8 h-8 md:w-12 md:h-12 transform rotate-90 md:rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="flex-1 text-center fade-in" style="transition-delay: 200ms;">
+                        <div class="bg-[#C00404] text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">02</div>
+                        <h3 class="font-bold text-lg">ご提案・査定</h3>
+                        <p class="text-sm text-gray-600 mt-1 px-2">物件調査や市場分析に基づき、最適なプランをご提案します。</p>
+                    </div>
+                     <div class="w-full md:w-auto md:flex-1 flex justify-center items-center h-16 md:h-20 text-gray-300 fade-in" style="transition-delay: 300ms;">
+                        <svg class="w-8 h-8 md:w-12 md:h-12 transform rotate-90 md:rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="flex-1 text-center fade-in" style="transition-delay: 400ms;">
+                        <div class="bg-[#C00404] text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">03</div>
+                        <h3 class="font-bold text-lg">戦略策定</h3>
+                        <p class="text-sm text-gray-600 mt-1 px-2">ご提案内容を基に、具体的な実行計画を策定します。</p>
+                    </div>
+                     <div class="w-full md:w-auto md:flex-1 flex justify-center items-center h-16 md:h-20 text-gray-300 fade-in" style="transition-delay: 500ms;">
+                        <svg class="w-8 h-8 md:w-12 md:h-12 transform rotate-90 md:rotate-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </div>
+                    <div class="flex-1 text-center fade-in" style="transition-delay: 600ms;">
+                        <div class="bg-[#C00404] text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl font-bold">04</div>
+                        <h3 class="font-bold text-lg">ご契約</h3>
+                        <p class="text-sm text-gray-600 mt-1 px-2">計画にご納得いただけましたら、契約を締結します。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTAセクション -->
+        <section class="bg-black text-white">
+            <div class="container mx-auto px-6 py-16 text-center">
+                <h2 class="text-3xl font-bold mb-2 fade-in">まずはお気軽にご相談ください</h2>
+                <p class="mb-8 fade-in">お客様の課題に合わせた最適なプランをご提案します。</p>
+                <a href="contact.html" class="bg-white text-black font-bold py-3 px-8 rounded-lg text-lg hover:bg-gray-200 transition-transform transform hover:scale-105 inline-block fade-in">
+                    お問い合わせフォームへ
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-black text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="font-bold text-xl mb-2">Next Asset Management Inc.</p>
+            <p>〒100-0005 東京都千代田区丸の内1-1-1</p>
+            <p class="mt-4 text-gray-400 text-sm">&copy; 2024 Next Asset Management Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top"
+        class="hidden fixed bottom-8 right-8 bg-[#ff9301] text-white p-3 rounded-full shadow-lg hover:bg-[#e68300] transition-all duration-300 z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

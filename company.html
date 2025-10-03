@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>会社概要 - Next Asset Management</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Next Asset Managementの会社概要ページです。当社の理念、代表挨拶、会社情報、沿革についてご紹介します。">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="text-gray-800">
+
+    <!-- ヘッダー (背景白バージョン) -->
+    <header id="header" class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-gray-800 logo-text">Next Asset</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-gray-700 hover:text-[#C00404] transition">ホーム</a>
+                <a href="service.html" class="text-gray-700 hover:text-[#C00404] transition">事業案内</a>
+                <a href="feature.html" class="text-gray-700 hover:text-[#C00404] transition">特徴</a>
+                <a href="company.html" class="text-[#C00404] font-bold transition">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-700 hover:text-[#C00404] transition whitespace-nowrap">仲介業者専用 ITANDI BB</a>
+                <a href="contact.html"
+                    class="bg-[#C00404] text-white px-4 py-2 rounded-md hover:bg-[#a00303] transition">お問い合わせ</a>
+            </nav>
+            <button id="hamburger-btn" class="md:hidden text-gray-800 z-50">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="hidden">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <!-- モバイル用メニュー -->
+        <div id="mobile-menu" class="md:hidden bg-white">
+            <nav class="flex flex-col items-center space-y-4 py-8">
+                <a href="./index.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">ホーム</a>
+                <a href="./service.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">事業案内</a>
+                <a href="./feature.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">特徴</a>
+                <a href="./company.html"
+                    class="text-[#C00404] font-bold hover:text-[#C00404] transition block py-2">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-700 hover:text-[#C00404] transition whitespace-nowrap block py-2">仲介業者専用 ITANDI
+                    BB</a>
+                <a href="./contact.html"
+                    class="bg-[#C00404] text-white px-6 py-2 rounded-md hover:bg-[#a00303] transition block mt-4">お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ページヘッダー -->
+        <section class="bg-black text-white py-24">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-5xl font-bold">COMPANY</h1>
+                <p class="text-lg mt-2">会社概要</p>
+            </div>
+        </section>
+
+        <!-- 代表挨拶セクション -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-5/12 fade-in">
+                        <img src="https://placehold.co/600x750/000000/ffffff?text=CEO" alt="代表取締役のポートレート"
+                            class="rounded-lg shadow-2xl object-cover w-full h-full">
+                    </div>
+                    <div class="md:w-7/12 fade-in" style="transition-delay: 200ms;">
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-800">未来の資産価値を、<br>共に創造する。</h2>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            変化の激しい時代において、不動産の価値もまた、常に変動しています。私たちは、現状維持を良しとせず、常に未来を見据えた不動産マネジメントを追求してきました。<br><br>
+                            テクノロジーと長年の経験を融合させ、データに基づいた客観的な分析と、人間ならではの温かみのあるサポートを両立させること。それが、お客様の大切な資産を守り、そして育てるための私たちの答えです。<br><br>
+                            お客様一人ひとりのパートナーとして、不動産の可能性を最大限に引き出し、共に豊かな未来を創造していくことをお約束します。
+                        </p>
+                        <p class="text-right text-lg font-bold mt-8">代表取締役社長</p>
+                        <p class="text-right text-2xl font-bold">次世代 太郎</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 会社情報テーブル -->
+        <section class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold fade-in">Profile</h2>
+                    <p class="text-gray-500 mt-1 fade-in">会社情報</p>
+                </div>
+                <div class="max-w-4xl mx-auto bg-white p-8 rounded-lg shadow-lg fade-in">
+                    <table class="w-full text-left">
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="py-4 font-bold w-1/3">会社名</td>
+                                <td class="py-4">Next Asset Management Inc.</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-4 font-bold">所在地</td>
+                                <td class="py-4">〒100-0005 東京都千代田区丸の内1-1-1</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-4 font-bold">設立</td>
+                                <td class="py-4">2010年4月1日</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-4 font-bold">資本金</td>
+                                <td class="py-4">5,000万円</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-4 font-bold">代表者</td>
+                                <td class="py-4">代表取締役社長 次世代 太郎</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="py-4 font-bold">事業内容</td>
+                                <td class="py-4">プロパティマネジメント事業<br>アセットマネジメント事業<br>不動産コンサルティング事業</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4 font-bold">免許番号</td>
+                                <td class="py-4">宅地建物取引業 東京都知事（1）第00000号</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 沿革セクション -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold fade-in">History</h2>
+                    <p class="text-gray-500 mt-1 fade-in">沿革</p>
+                </div>
+                <div class="max-w-2xl mx-auto">
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <h3 class="text-xl font-bold">2010年4月</h3>
+                        <p class="text-gray-600 mt-1">Next Asset Management Inc. 設立</p>
+                    </div>
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <h3 class="text-xl font-bold">2012年8月</h3>
+                        <p class="text-gray-600 mt-1">管理戸数1,000戸を突破</p>
+                    </div>
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <h3 class="text-xl font-bold">2015年11月</h3>
+                        <p class="text-gray-600 mt-1">アセットマネジメント事業を開始</p>
+                    </div>
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <h3 class="text-xl font-bold">2020年5月</h3>
+                        <p class="text-gray-600 mt-1">管理戸数5,000戸を突破、本社を現在の丸の内に移転</p>
+                    </div>
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <h3 class="text-xl font-bold">2024年1月</h3>
+                        <p class="text-gray-600 mt-1">プライバシーマーク取得</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- アクセスマップ -->
+        <section class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold fade-in">Access</h2>
+                    <p class="text-gray-500 mt-1 fade-in">アクセスマップ</p>
+                </div>
+                <div class="fade-in">
+                    <div class="w-full h-96 bg-gray-300 rounded-lg overflow-hidden shadow-lg">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.828236113115!2d139.7645491763138!3d35.68123612984933!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bfbd89f700b%3A0x277c49ba34ed38!2z5p2x5Lqs6aeF!5e0!3m2!1sja!2sjp!4v1714537713292!5m2!1sja!2sjp"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                    <p class="text-center mt-4 text-gray-700">JR「東京駅」丸の内中央口より徒歩1分</p>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-black text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="font-bold text-xl mb-2">Next Asset Management Inc.</p>
+            <p>〒100-0005 東京都千代田区丸の内1-1-1</p>
+            <p class="mt-4 text-gray-400 text-sm">&copy; 2024 Next Asset Management Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top"
+        class="hidden fixed bottom-8 right-8 bg-[#ff9301] text-white p-3 rounded-full shadow-lg hover:bg-[#e68300] transition-all duration-300 z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

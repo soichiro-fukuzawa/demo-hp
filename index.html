@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Asset Management - 未来の価値をデザインする</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide-react@0.292.0/dist/lucide-react.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="text-gray-800">
+
+    <!-- ヘッダー -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white logo-text">Next Asset</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="#home" class="text-[#C00404] font-bold transition">ホーム</a>
+                <a href="./service.html" class="text-white hover:text-gray-300 transition">事業案内</a>
+                <a href="./feature.html" class="text-white hover:text-gray-300 transition">特徴</a>
+                <a href="./company.html" class="text-white hover:text-gray-300 transition">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-white hover:text-gray-300 transition whitespace-nowrap">仲介業者専用 ITANDI BB</a>
+                <a href="./contact.html"
+                    class="bg-[#C00404] text-white px-4 py-2 rounded-md hover:bg-[#a00303] transition">お問い合わせ</a>
+            </nav>
+            <!-- ハンバーガーメニューボタン -->
+            <button id="hamburger-btn" class="md:hidden text-white z-50">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="hidden">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <!-- モバイル用メニュー -->
+        <div id="mobile-menu" class="md:hidden bg-white">
+            <nav class="flex flex-col items-center space-y-4 py-8">
+                <a href="#home" class="text-gray-700 hover:text-[#C00404] transition block py-2">ホーム</a>
+                <a href="./service.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">事業案内</a>
+                <a href="./feature.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">特徴</a>
+                <a href="./company.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-700 hover:text-[#C00404] transition whitespace-nowrap block py-2">仲介業者専用 ITANDI
+                    BB</a>
+                <a href="./contact.html"
+                    class="bg-[#C00404] text-white px-6 py-2 rounded-md hover:bg-[#a00303] transition block mt-4">お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ヒーローセクション (ファーストビュー) -->
+        <section id="home" class="relative h-screen flex items-center justify-center text-center text-white">
+            <div class="hero-video-container">
+                <!-- 
+                    動画ファイルをここに設定します。
+                    高品質なフリー素材サイトPexelsの動画をサンプルとして使用しています。
+                    ご自身の動画ファイルに差し替えてください。
+                -->
+                <video src="./video.mp4" class="hero-video" autoplay loop muted playsinline
+                    poster="https://placehold.co/1920x1080/334155/ffffff?text=Loading+Video...">
+                </video>
+            </div>
+            <div class="hero-overlay"></div>
+
+            <div class="z-10 p-6">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 leading-tight">
+                    この街で、最高の選択を。
+                </h1>
+                <p class="text-lg md:text-xl max-w-2xl mx-auto">
+                    未来の価値をデザインする不動産マネジメント。私たちは、専門知識と革新的な視点で、お客様の資産価値を最大化します。
+                </p>
+                <a href="#contact"
+                    class="mt-8 inline-block bg-white text-black font-bold py-3 px-8 rounded-lg text-lg hover:bg-gray-200 transition-transform transform hover:scale-105">
+                    無料相談はこちら
+                </a>
+            </div>
+        </section>
+
+        <!-- 事業案内セクション -->
+        <section id="service" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <div class="text-center mb-16">
+                     <h2 class="text-4xl font-bold fade-in">事業案内</h2>
+                     <p class="text-gray-500 mt-1 fade-in">SERVICE</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <!-- カード1 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg fade-in" style="transition-delay: 100ms;">
+                        <div
+                            class="bg-[#C00404] text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                                <circle cx="12" cy="12" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">プロパティマネジメント</h3>
+                        <p class="text-gray-600">収益不動産の運営管理をトータルでサポート。入居者募集からメンテナンスまで、オーナー様の手を煩わせません。</p>
+                    </div>
+                    <!-- カード2 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg fade-in" style="transition-delay: 200ms;">
+                        <div
+                            class="bg-[#C00404] text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="m12 14 4-4"></path>
+                                <path d="M3.34 19a10 10 0 1 1 17.32 0"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">アセットマネジメント</h3>
+                        <p class="text-gray-600">市場分析に基づき、不動産ポートフォリオを最適化。売買戦略や資金計画を通じて、資産価値の向上を目指します。</p>
+                    </div>
+                    <!-- カード3 -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg fade-in" style="transition-delay: 300ms;">
+                        <div
+                            class="bg-[#C00404] text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">コンサルティング</h3>
+                        <p class="text-gray-600">不動産投資、相続対策、有効活用など、お客様の多様なニーズに対し、専門家として最適な解決策をご提案します。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特徴セクション -->
+        <section id="feature" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                     <h2 class="text-4xl font-bold fade-in">特徴</h2>
+                     <p class="text-gray-500 mt-1 fade-in">FEATURE</p>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="md:w-1/2 fade-in">
+                        <img src="https://placehold.co/600x400/000000/ffffff?text=Our+Team&font=noto-sans-jp"
+                            alt="オフィスでミーティングするチーム" class="rounded-lg shadow-xl">
+                    </div>
+                    <div class="md:w-1/2 fade-in" style="transition-delay: 150ms;">
+                        <h3 class="text-3xl font-bold mb-4">データと経験に基づく、<br>最適なソリューション。</h3>
+                        <p class="text-gray-600 mb-4">
+                            私たちは、最新の市場データ分析と、長年培ってきた業界での経験を融合させます。これにより、表面的な情報だけでは見抜けない不動産の真の価値を引き出し、お客様一人ひとりに合わせた最適な戦略をご提案することが可能です。
+                        </p>
+                        <ul class="space-y-2">
+                            <li class="flex items-start"><span
+                                    class="text-[#C00404] mr-2 font-bold">✔</span><span>徹底した市場分析と将来予測</span></li>
+                            <li class="flex items-start"><span
+                                    class="text-[#C00404] mr-2 font-bold">✔</span><span>各分野の専門家によるチーム体制</span></li>
+                            <li class="flex items-start"><span
+                                    class="text-[#C00404] mr-2 font-bold">✔</span><span>テクノロジーを活用した効率的な管理システム</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- お問い合わせセクション -->
+        <section id="contact" class="py-20 bg-black text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-2 fade-in">お問い合わせ</h2>
+                <p class="mb-8 fade-in">不動産に関するご相談は、お気軽にご連絡ください。</p>
+                <a href="#"
+                    class="bg-white text-black font-bold py-3 px-8 rounded-lg text-lg hover:bg-gray-200 transition-transform transform hover:scale-105 inline-block fade-in">
+                    お問い合わせフォームへ
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer id="company" class="bg-black text-white py-10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="font-bold text-xl mb-2">Next Asset Management Inc.</p>
+            <p>〒100-0005 東京都千代田区丸の内1-1-1</p>
+            <p class="mt-4 text-gray-400 text-sm">&copy; 2024 Next Asset Management Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" id="back-to-top"
+        class="hidden fixed bottom-8 right-8 bg-[#ff9301] text-white p-3 rounded-full shadow-lg hover:bg-[#e68300] transition-all duration-300 z-50">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

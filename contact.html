@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせ - Next Asset Management</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Next Asset Managementへのお問い合わせはこちらから。不動産管理、資産運用、コンサルティングに関するご相談をお待ちしております。">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Noto Sans JP -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="text-gray-800">
+
+    <!-- ヘッダー (背景白バージョン) -->
+    <header id="header" class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-gray-800 logo-text">Next Asset</a>
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-gray-700 hover:text-[#C00404] transition">ホーム</a>
+                <a href="service.html" class="text-gray-700 hover:text-[#C00404] transition">事業案内</a>
+                <a href="feature.html" class="text-gray-700 hover:text-[#C00404] transition">特徴</a>
+                <a href="company.html" class="text-gray-700 hover:text-[#C00404] transition">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-700 hover:text-[#C00404] transition whitespace-nowrap">仲介業者専用 ITANDI BB</a>
+                <a href="contact.html"
+                    class="bg-[#C00404] text-white px-4 py-2 rounded-md hover:bg-[#a00303] transition">お問い合わせ</a>
+            </nav>
+            <button id="hamburger-btn" class="md:hidden text-gray-800 z-50">
+                <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+                <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="hidden">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+        <!-- モバイル用メニュー -->
+        <div id="mobile-menu" class="md:hidden bg-white">
+            <nav class="flex flex-col items-center space-y-4 py-8">
+                <a href="./index.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">ホーム</a>
+                <a href="./service.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">事業案内</a>
+                <a href="./feature.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">特徴</a>
+                <a href="./company.html" class="text-gray-700 hover:text-[#C00404] transition block py-2">会社概要</a>
+                <a href="https://www.itandi.co.jp/" target="_blank" rel="noopener noreferrer"
+                    class="text-gray-700 hover:text-[#C00404] transition whitespace-nowrap block py-2">仲介業者専用 ITANDI
+                    BB</a>
+                <a href="./contact.html"
+                    class="bg-[#C00404] text-white px-6 py-2 rounded-md hover:bg-[#a00303] transition block mt-4">お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h1 class="text-4xl font-bold text-gray-800">お問い合わせ</h1>
+                <p class="text-gray-600 mt-2">CONTACT</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-white p-8 md:p-12 rounded-lg shadow-xl">
+                <p class="mb-8 text-center text-gray-600">
+                    不動産に関するご相談、資料請求など、お気軽にお問い合わせください。<br>
+                    担当者より通常1〜3営業日以内にご返信いたします。
+                </p>
+                <form id="contact-form" novalidate>
+                    <div class="space-y-6">
+                        <!-- お名前 -->
+                        <div>
+                            <label for="name" class="form-label">お名前<span class="required-badge">必須</span></label>
+                            <input type="text" id="name" name="name" class="form-input mt-1" placeholder="山田 太郎"
+                                required>
+                        </div>
+
+                        <!-- 会社名 -->
+                        <div>
+                            <label for="company" class="form-label">会社名</label>
+                            <input type="text" id="company" name="company" class="form-input mt-1"
+                                placeholder="株式会社Next Asset">
+                        </div>
+
+                        <!-- メールアドレス -->
+                        <div>
+                            <label for="email" class="form-label">メールアドレス<span class="required-badge">必須</span></label>
+                            <input type="email" id="email" name="email" class="form-input mt-1"
+                                placeholder="yamada@example.com" required>
+                        </div>
+
+                        <!-- 電話番号 -->
+                        <div>
+                            <label for="phone" class="form-label">電話番号</label>
+                            <input type="tel" id="phone" name="phone" class="form-input mt-1"
+                                placeholder="090-1234-5678">
+                        </div>
+
+                        <!-- お問い合わせの目的 (ラジオボタン) -->
+                        <div>
+                            <label class="form-label">お問い合わせの目的<span class="required-badge">必須</span></label>
+                            <div class="mt-2 space-y-2">
+                                <div class="flex items-center">
+                                    <input type="radio" id="purpose-property" name="purpose" value="物件に関するご相談"
+                                        class="form-radio" required>
+                                    <label for="purpose-property"
+                                        class="ml-3 block text-sm text-gray-700">物件に関するご相談</label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="radio" id="purpose-document" name="purpose" value="資料請求"
+                                        class="form-radio">
+                                    <label for="purpose-document" class="ml-3 block text-sm text-gray-700">資料請求</label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="radio" id="purpose-recruit" name="purpose" value="採用について"
+                                        class="form-radio">
+                                    <label for="purpose-recruit" class="ml-3 block text-sm text-gray-700">採用について</label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="radio" id="purpose-other" name="purpose" value="その他"
+                                        class="form-radio">
+                                    <label for="purpose-other" class="ml-3 block text-sm text-gray-700">その他</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ご興味のあるサービス (チェックボックス) -->
+                        <div>
+                            <label class="form-label">ご興味のあるサービス（複数選択可）</label>
+                            <div class="mt-2 space-y-2">
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="service-pm" name="service[]" value="プロパティマネジメント"
+                                        class="form-checkbox rounded">
+                                    <label for="service-pm" class="ml-3 block text-sm text-gray-700">プロパティマネジメント</label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="service-am" name="service[]" value="アセットマネジメント"
+                                        class="form-checkbox rounded">
+                                    <label for="service-am" class="ml-3 block text-sm text-gray-700">アセットマネジメント</label>
+                                </div>
+                                <div class="flex items-center">
+                                    <input type="checkbox" id="service-consulting" name="service[]" value="コンサルティング"
+                                        class="form-checkbox rounded">
+                                    <label for="service-consulting"
+                                        class="ml-3 block text-sm text-gray-700">コンサルティング</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- お問い合わせ内容 -->
+                        <div>
+                            <label for="message" class="form-label">お問い合わせ内容<span
+                                    class="required-badge">必須</span></label>
+                            <textarea id="message" name="message" rows="6" class="form-input mt-1"
+                                placeholder="具体的なご相談内容をご記入ください。" required></textarea>
+                        </div>
+
+                        <!-- プライバシーポリシー同意 -->
+                        <div class="flex items-center">
+                            <input type="checkbox" id="privacy" name="privacy" class="form-checkbox rounded" required>
+                            <label for="privacy" class="ml-2 block text-sm text-gray-700">
+                                <a href="#" class="underline hover:text-[#C00404]">プライバシーポリシー</a>に同意します。
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-10">
+                        <button type="submit"
+                            class="bg-[#C00404] text-white font-bold py-3 px-12 rounded-lg text-lg hover:bg-[#a00303] transition-transform transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed">
+                            送信する
+                        </button>
+                    </div>
+                </form>
+                <div id="form-message" class="mt-6 text-center"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-black text-white py-10 mt-20">
+        <div class="container mx-auto px-6 text-center">
+            <p class="font-bold text-xl mb-2">Next Asset Management Inc.</p>
+            <p>〒100-0005 東京都千代田区丸の内1-1-1</p>
+            <p class="mt-4 text-gray-400 text-sm">&copy; 2024 Next Asset Management Inc. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
